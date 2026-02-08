@@ -1,0 +1,219 @@
+[
+  {
+    "objectID": "top_01",
+    "name": "black crop top",
+    "category": "tops",
+    "style": ["streetwear", "casual"],
+    "color": "black",
+    "season": ["summer"],
+    "price": 8500,
+    "image": "/images/black crop top.jpeg",
+    "pair_with": ["bottoms", "shoes", "accessories"],
+    "ranking_score": 92
+  },
+  {
+    "objectID": "top_02",
+    "name": "White Oversized Tee",
+    "category": "tops",
+    "style": ["streetwear"],
+    "color": "white",
+    "season": ["summer"],
+    "price": 7000,
+    "image": "/images/white oversized tee.jpeg",
+    "pair_with": ["bottoms", "shoes"],
+    "ranking_score": 90
+  },
+  {
+    "objectID": "top_03",
+    "name": "Beige Knit Top",
+    "category": "tops",
+    "style": ["chic"],
+    "color": "beige",
+    "season": ["autumn"],
+    "price": 10500,
+    "image": "/images/beige knit top.jpeg",
+    "pair_with": ["bottoms", "accessories"],
+    "ranking_score": 88
+  },
+  {
+    "objectID": "top_04",
+    "name": "Brown Long Sleeve Tee",
+    "category": "tops",
+    "style": ["casual"],
+    "color": "brown",
+    "season": ["autumn"],
+    "price": 9000,
+    "image": "/images/brown long sleeve tee.jpeg",
+    "pair_with": ["bottoms"],
+    "ranking_score": 86
+  },
+  {
+    "objectID": "top_05",
+    "name": "Denim Shirt",
+    "category": "tops",
+    "style": ["casual", "streetwear"],
+    "color": "blue",
+    "season": ["spring"],
+    "image": "/images/denim shirt.jpeg",
+    "price": 11000,
+    "pair_with": ["bottoms"],
+    "ranking_score": 87
+  },
+  {
+    "objectID": "top_06",
+    "name": "Black Turtleneck",
+    "category": "tops",
+    "style": ["chic"],
+    "color": "black",
+    "season": ["winter"],
+    "image": "/images/black turtleneck.jpeg",
+    "price": 12000,
+    "pair_with": ["bottoms", "accessories"],
+    "ranking_score": 89
+  },
+  {
+    "objectID": "bottom_01",
+    "name": "High-Waist Blue Jeans",
+    "category": "bottoms",
+    "style": ["streetwear", "casual"],
+    "color": "blue",
+    "image": "/images/High-Waist Blue Jeans.jpeg",
+    "price": 15000,
+    "pair_with": ["tops", "shoes"],
+    "ranking_score": 95
+  },
+
+  {
+    "objectID": "bottom_02",
+    "name": "Black Cargo Pants",
+    "category": "bottoms",
+    "style": ["streetwear"],
+    "color": "black",
+    "image": "/images/black cargo pants.jpeg",
+    "price": 16500,
+    "pair_with": ["tops", "shoes"],
+    "ranking_score": 94
+  },
+  {
+    "objectID": "bottom_03",
+    "name": "Beige Tailored Pants",
+    "category": "bottoms",
+    "style": ["chic"],
+    "color": "beige",
+    "image": "/images/beige tailored pants.jpeg",
+    "price": 18000,
+    "pair_with": ["tops"],
+    "ranking_score": 91
+  },
+  {
+    "objectID": "bottom_04",
+    "name": "Denim Mini Skirt",
+    "category": "bottoms",
+    "style": ["casual"],
+    "color": "blue",
+    "image": "/images/denim mini skirt.jpeg",
+    "price": 12000,
+    "pair_with": ["tops", "shoes"],
+    "ranking_score": 88
+  },
+  {
+    "objectID": "bottom_05",
+    "name": "Black Pleated Skirt",
+    "category": "bottoms",
+    "style": ["chic"],
+    "color": "black",
+    "image": "/images/black pleated skirt.jpeg",
+    "price": 13500,
+    "pair_with": ["tops", "accessories"],
+    "ranking_score": 90
+  },
+  {
+    "objectID": "acc_01",
+    "name": "Black Mini Handbag",
+    "category": "accessories",
+    "style": ["chic"],
+    "color": "black",
+    "image": "/images/black mini handbag.jpeg",
+    "price": 18000,
+    "pair_with": ["tops", "bottoms"],
+    "ranking_score": 92
+  },
+  {
+    "objectID": "acc_02",
+    "name": "Gold Chain Necklace",
+    "category": "accessories",
+    "style": ["chic"],
+    "color": "gold",
+    "image": "/images/gold chain necklace.jpeg",
+    "price": 10000,
+    "pair_with": ["tops"],
+    "ranking_score": 90
+  },
+  {
+    "objectID": "acc_03",
+    "name": "Black Sunglasses",
+    "category": "accessories",
+    "style": ["streetwear"],
+    "color": "black",
+    "image": "/images/black sunglasses.jpeg",
+    "price": 9000,
+    "pair_with": ["tops"],
+    "ranking_score": 88
+  },
+  {
+    "objectID": "acc_04",
+    "name": "Leather Belt",
+    "category": "accessories",
+    "style": ["casual"],
+    "color": "brown",
+    "image": "/images/leather belt.jpeg",
+    "price": 7500,
+    "pair_with": ["bottoms"],
+    "ranking_score": 85
+  },
+  {
+    "objectID": "shoe_01",
+    "name": "White Sneakers",
+    "category": "shoes",
+    "style": ["streetwear", "casual"],
+    "color": "white",
+    "image": "/images/white sneakers.jpeg",
+    "price": 20000,
+    "pair_with": ["tops", "bottoms"],
+    "ranking_score": 96
+  },
+  {
+    "objectID": "shoe_02",
+    "name": "Black Chunky Sneakers",
+    "category": "shoes",
+    "style": ["streetwear"],
+    "color": "black",
+    "image": "/images/black chunky sneakers.jpeg",
+    "price": 22000,
+    "pair_with": ["bottoms"],
+    "ranking_score": 94
+  },
+  {
+    "objectID": "shoe_03",
+    "name": "Brown Leather Loafers",
+    "category": "shoes",
+    "style": ["chic"],
+    "color": "brown",
+    "image": "/images/brown leather loafers.jpeg",
+    "price": 25000,
+    "pair_with": ["bottoms"],
+    "ranking_score": 90
+  },
+  {
+    "objectID": "shoe_04",
+    "name": "Beige Heeled Sandals",
+    "category": "shoes",
+    "style": ["chic"],
+    "color": "beige",
+    "image": "/images/beige heeled sandals.jpeg",
+    "price": 23000,
+    "pair_with": ["bottoms"],
+    "ranking_score": 89
+  }
+]
+    
